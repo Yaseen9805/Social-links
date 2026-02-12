@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
+  <title>Frontend Mentor | Social links profile</title>
+
+  <style>
+    * {
+      padding: 0;
+      margin: 0;
+      font-family: 'Inter';
+      box-sizing: border-box;
+    }
+
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 95vh;
+      background-color: rgb(20, 20, 20);
+    }
+
+    .card {
+      color: white;
+      background-color: rgba(32, 29, 29, 0.89);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      height: 60vh;
+      width: 20vw;
+      border-radius: 10px;
+    }
+
+    .card .img {
+      width: 70px;
+      height: 70px;
+      margin-top: 30px;
+      margin-bottom: 30px;
+    }
+
+    .card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 100%;
+      
+      
+    }
+    .card .name-location{
+      margin-bottom: 10px;
+      text-align: center;
+      line-height: 1.5;
+    }
+    .card .name-location p{
+      color: rgb(124, 196, 52);
+    }
+    .card .description{
+      color: rgb(180, 180, 180);
+      margin-bottom: 20px;
+    }
+    .card .boxes{
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+
+    }
+    .card .boxes .box{
+      border-radius: 7px;
+      height: 4.5vh;
+      width: 16vw;
+      padding:8px;
+      text-align: center;
+      background-color: rgba(63, 59, 59, 0.89);
+      font-weight: 500;
+      transition:0.5s;
+    }
+    .card .box:hover{
+      background-color:rgb(124, 196, 52);
+      color: rgba(32, 29, 29, 0.89);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <div class="img">
+      <img src="assets/images/Passport size photo.jpg" alt="">
+    </div>
+    <div class="name-location">
+      <h2>Syed Yaseenuddin</h2>
+      <p>Hyderabad,India</p>
+    </div>
+    <div class="description">
+      "Fullstack Developer and avid Reader."
+    </div>
+    <div class="boxes">
+      <div class="box github">Github</div>
+      <div class="box linkedin">LinkedIn</div>
+      <div class="box X">X</div>
+      <div class="box Instagram">Instagram</div>
+      <div class="box Frontend Mentor">Fronend Mentor</div>
+    </div>
+  </div>
+</body>
+
+</html>
